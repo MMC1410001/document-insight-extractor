@@ -1,0 +1,12 @@
+streamlit
+PyPDF2
+pypdf
+python-dotenv
+langchain-community
+langchain-openai  
+chromadb
+protobuf==3.20.*
+langchain-chroma
+sentence-transformers
+langchain-huggingface
+pysqlite3-binary
